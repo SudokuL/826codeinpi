@@ -1,0 +1,29 @@
+{
+  "timestamp": "20250825_120113",
+  "camera_settings": {
+    "exposure": -8,
+    "brightness": 0.4,
+    "contrast": 1.1,
+    "saturation": 45,
+    "score": 985.3257947133998
+  },
+  "focus_history": [
+    {
+      "method": "manual_fine_tune",
+      "focus": 60,
+      "score": 1257.7399981002477
+    },
+    {
+      "method": "adaptive_search",
+      "focus": 195,
+      "score": 1153.6640687610907
+    }
+  ],
+  "recommendations": [
+    "摄像头设置优化效果良好",
+    "使用手动对焦模式以获得更稳定的效果",
+    "确保拍摄对象有足够的光线和对比度",
+    "避免在低光环境下进行对焦",
+    "定期清洁摄像头镜头"
+  ]
+}
